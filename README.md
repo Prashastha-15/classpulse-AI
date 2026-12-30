@@ -2,7 +2,7 @@
 
 **A Privacy-Preserving Multimodal Attendance and Classroom Engagement Intelligence Agent**
 
-- **Live URL:** [https://ais-pre-coatcjxb3j2sr5b3jivwlh-1056344939513.asia-southeast1.run.app](https://ais-pre-coatcjxb3j2sr5b3jivwlh-1056344939513.asia-southeast1.run.app)
+- **Live URL:** https://classpulse-ai-5850.ai.studio/
 
 ---
 
